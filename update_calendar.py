@@ -35,6 +35,7 @@ from __future__ import annotations
 import argparse
 import html
 import json
+import os
 import re
 import sys
 import time
@@ -61,7 +62,16 @@ DOCS_DIR = ROOT_DIR / "docs"
 ICS_PATH = DOCS_DIR / ICS_FILENAME
 HTML_PATH = DOCS_DIR / "index.html"
 STATE_PATH = DOCS_DIR / "schedule_state.json"
+ALERT_PATH = DOCS_DIR / "latest_alert.md"
 MD_PATH = ROOT_DIR / "Alabama_MBB_2026-27.md"
+
+# Change prefixes that trigger an immediate notification alert
+ALERT_PREFIXES = (
+    "[TV Updated]",
+    "[Time Updated]",
+    "[SEC Tournament]",
+    "[YouTube LIVE]",
+)
 
 HTTP_TIMEOUT_SECONDS = 25
 HTTP_MAX_RETRIES = 3
@@ -89,6 +99,7 @@ STEPS = [
     "Generate RFC 5545 iCalendar (.ics) file with YouTube links",
     "Generate GitHub Pages landing page (docs/index.html) and Markdown table",
     "Save updated state snapshot (docs/schedule_state.json)",
+    "Dispatch notification alerts for TV, tip-off time, or live stream updates",
 ]
 
 
@@ -1160,6 +1171,138 @@ def build_html(
 
 
 # ---------------------------------------------------------------------------
+# Step 9: Notification Alert Dispatcher (GitHub Issue + ntfy/Discord/Pushover/Webhook)
+# ---------------------------------------------------------------------------
+def http_post(url: str, data: bytes, headers: dict[str, str]) -> None:
+    """Send an HTTP POST request with clear error reporting."""
+    req = urllib.request.Request(url, data=data, headers=headers, method="POST")
+    with urllib.request.urlopen(req, timeout=15) as resp:
+        status = getattr(resp, "status", 200)
+        if status >= 400:
+            raise RuntimeError(f"HTTP {status} from {url}")
+
+
+def dispatch_notifications(
+    changes: list[str],
+    updated_ct: str,
+    force_test: bool = False,
+) -> bool:
+    """Filter for TV/time/SEC Tournament/YouTube LIVE updates and send alerts."""
+    if force_test:
+        alert_items = [
+            "[Test Alert] Alabama MBB notification pipeline is active (TV channels, tip-off times, SEC Tournament, and YouTube live streams)."
+        ]
+    else:
+        alert_items = [
+            c for c in changes if any(c.startswith(prefix) for prefix in ALERT_PREFIXES)
+        ]
+
+    if not alert_items:
+        # Remove stale alert file so GitHub Actions does not post a duplicate comment
+        if ALERT_PATH.exists():
+            ALERT_PATH.unlink()
+        log_info("No TV channel, tip-off time, SEC Tournament, or YouTube LIVE alerts to send.")
+        return False
+
+    title = f"Alabama MBB Update ({len(alert_items)} alert{'s' if len(alert_items) != 1 else ''})"
+    bullets = "\n".join(f"- {item}" for item in alert_items)
+    markdown_body = (
+        f"### {title} — {updated_ct}\n\n"
+        f"{bullets}\n\n"
+        f"- Live Calendar: {PAGES_BASE_URL}/\n"
+        f"- Direct .ics Feed: {ICS_PUBLIC_URL}\n"
+    )
+    plain_body = f"{title} ({updated_ct})\n{bullets}\nCalendar: {PAGES_BASE_URL}/"
+
+    # Write docs/latest_alert.md so GitHub Actions can post a GitHub Issue notification
+    ALERT_PATH.write_text(markdown_body, encoding="utf-8")
+    log_info(f"Wrote alert payload to {ALERT_PATH} ({len(alert_items)} item(s)).")
+
+    sent_channels: list[str] = ["GitHub Issue (via workflow)"]
+
+    # Optional Channel 1: ntfy.sh (or self-hosted ntfy server)
+    ntfy_topic = os.environ.get("NTFY_TOPIC", "").strip()
+    if ntfy_topic:
+        ntfy_url = ntfy_topic if ntfy_topic.startswith("http") else f"https://ntfy.sh/{ntfy_topic}"
+        try:
+            http_post(
+                ntfy_url,
+                plain_body.encode("utf-8"),
+                {
+                    "Title": title,
+                    "Tags": "basketball,tv",
+                    "Click": f"{PAGES_BASE_URL}/",
+                },
+            )
+            sent_channels.append("ntfy")
+            log_info(f"Sent ntfy alert to {ntfy_url}.")
+        except Exception as exc:
+            log_warn(f"ntfy notification failed: {exc}")
+
+    # Optional Channel 2: Discord Webhook
+    discord_url = os.environ.get("DISCORD_WEBHOOK_URL", "").strip()
+    if discord_url:
+        try:
+            payload = json.dumps({"content": markdown_body}).encode("utf-8")
+            http_post(
+                discord_url,
+                payload,
+                {"Content-Type": "application/json", "User-Agent": "Alabama-MBB-Calendar/1.0"},
+            )
+            sent_channels.append("Discord")
+            log_info("Sent Discord webhook alert.")
+        except Exception as exc:
+            log_warn(f"Discord notification failed: {exc}")
+
+    # Optional Channel 3: Pushover
+    po_token = os.environ.get("PUSHOVER_TOKEN", "").strip()
+    po_user = os.environ.get("PUSHOVER_USER", "").strip()
+    if po_token and po_user:
+        try:
+            form = urllib.parse.urlencode(
+                {
+                    "token": po_token,
+                    "user": po_user,
+                    "title": title,
+                    "message": plain_body,
+                    "url": f"{PAGES_BASE_URL}/",
+                }
+            ).encode("utf-8")
+            http_post(
+                "https://api.pushover.net/1/messages.json",
+                form,
+                {"Content-Type": "application/x-www-form-urlencoded"},
+            )
+            sent_channels.append("Pushover")
+            log_info("Sent Pushover alert.")
+        except Exception as exc:
+            log_warn(f"Pushover notification failed: {exc}")
+
+    # Optional Channel 4: Generic JSON Webhook (e.g., Home Assistant / Slack / Gotify)
+    webhook_url = os.environ.get("WEBHOOK_URL", "").strip()
+    if webhook_url:
+        try:
+            payload = json.dumps(
+                {
+                    "title": title,
+                    "updated_ct": updated_ct,
+                    "alerts": alert_items,
+                    "text": plain_body,
+                    "calendar_url": f"{PAGES_BASE_URL}/",
+                    "ics_url": ICS_PUBLIC_URL,
+                }
+            ).encode("utf-8")
+            http_post(webhook_url, payload, {"Content-Type": "application/json"})
+            sent_channels.append("Webhook")
+            log_info("Sent generic webhook alert.")
+        except Exception as exc:
+            log_warn(f"Generic webhook notification failed: {exc}")
+
+    log_info(f"Alert channels ready/dispatched: {', '.join(sent_channels)}.")
+    return True
+
+
+# ---------------------------------------------------------------------------
 # Main Entrypoint
 # ---------------------------------------------------------------------------
 def main() -> int:
@@ -1169,10 +1312,21 @@ def main() -> int:
         action="store_true",
         help="Exit early unless an Alabama game is currently in its tip-off/live/postgame window.",
     )
+    parser.add_argument(
+        "--test-alert",
+        action="store_true",
+        help="Trigger a test notification alert immediately to verify delivery.",
+    )
     args = parser.parse_args()
 
     now_utc = datetime.now(timezone.utc)
     updated_ct = now_utc.astimezone(get_central_tz(now_utc)).strftime("%Y-%m-%d %I:%M %p CT")
+
+    if args.test_alert:
+        log_step_start(8)
+        dispatch_notifications([], updated_ct, force_test=True)
+        print("\n[SUCCESS] Test alert generated cleanly.")
+        return 0
 
     prev_state = load_previous_state(STATE_PATH)
 
@@ -1243,6 +1397,10 @@ def main() -> int:
         }
         STATE_PATH.write_text(json.dumps(state_payload, indent=2) + "\n", encoding="utf-8")
         log_info(f"Wrote {STATE_PATH}.")
+
+        # Step 9
+        log_step_start(8)
+        dispatch_notifications(changes, updated_ct)
 
         print(f"\n[SUCCESS] All {len(STEPS)}/{len(STEPS)} steps completed cleanly.")
         return 0

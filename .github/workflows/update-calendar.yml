@@ -10,9 +10,16 @@ on:
     #    Exits in <1 second on non-game days via --gameday-only
     - cron: "0,30 17-23,0-5 * 10-12,1-3 *"
   workflow_dispatch:
+    inputs:
+      test_alert:
+        description: "Send a test notification alert"
+        required: false
+        default: false
+        type: boolean
 
 permissions:
   contents: write
+  issues: write
 
 jobs:
   update-calendar:
@@ -26,12 +33,38 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Run single-script calendar & YouTube updater
+      - name: Run single-script calendar, YouTube & alert updater
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+          PUSHOVER_TOKEN: ${{ secrets.PUSHOVER_TOKEN }}
+          PUSHOVER_USER: ${{ secrets.PUSHOVER_USER }}
+          WEBHOOK_URL: ${{ secrets.WEBHOOK_URL }}
         run: |
-          if [ "${{ github.event.schedule }}" = "0,30 17-23,0-5 * 10-12,1-3 *" ]; then
+          if [ "${{ inputs.test_alert }}" = "true" ]; then
+            python3 update_calendar.py --test-alert
+          elif [ "${{ github.event.schedule }}" = "0,30 17-23,0-5 * 10-12,1-3 *" ]; then
             python3 update_calendar.py --gameday-only
           else
             python3 update_calendar.py
+          fi
+
+      - name: Post GitHub Issue notification alert if triggered
+        if: always()
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          if [ -f docs/latest_alert.md ]; then
+            ISSUE_TITLE="Alabama MBB Live Alerts"
+            ISSUE_NUM=$(gh issue list --state open --search "\"${ISSUE_TITLE}\" in:title" --json number,title --jq ".[] | select(.title == \"${ISSUE_TITLE}\") | .number" | head -n 1)
+            if [ -z "$ISSUE_NUM" ]; then
+              gh issue create --title "${ISSUE_TITLE}" --body-file docs/latest_alert.md
+            else
+              gh issue comment "$ISSUE_NUM" --body-file docs/latest_alert.md
+            fi
+            rm -f docs/latest_alert.md
+          else
+            echo "No alert payload generated; skipping GitHub Issue notification."
           fi
 
       - name: Commit and push updated calendar if changed
@@ -41,7 +74,7 @@ jobs:
           if git diff --quiet docs/alabama-mbb-2026-27.ics docs/schedule_state.json Alabama_MBB_2026-27.md; then
             echo "No changes detected; skipping commit."
           else
-            git add docs/ Alabama_MBB_2026-27.md
+            git add docs/alabama-mbb-2026-27.ics docs/index.html docs/schedule_state.json Alabama_MBB_2026-27.md
             git commit -m "Update Alabama MBB 2026-27 calendar ($(date -u +'%Y-%m-%d %H:%M UTC'))"
             git push
           fi
