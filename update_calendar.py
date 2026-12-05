@@ -1182,16 +1182,41 @@ def http_post(url: str, data: bytes, headers: dict[str, str]) -> None:
             raise RuntimeError(f"HTTP {status} from {url}")
 
 
+def build_test_alert_items(state: dict[str, Any]) -> list[str]:
+    """Build realistic test alert lines using the last played game and next upcoming game."""
+    games = state.get("games", [])
+    played = [g for g in games if g.get("played")]
+    upcoming = [g for g in games if not g.get("played")]
+    items: list[str] = []
+
+    if played:
+        last_g = played[-1]
+        items.append(
+            f"[Last Game] {last_g['start_date']} {last_g['matchup']} ({last_g['result']}) | "
+            f"TV: {last_g['tv']} | YouTube: {last_g.get('youtube_url', 'N/A')}"
+        )
+    if upcoming:
+        next_g = upcoming[0]
+        items.append(
+            f"[Next Game] {next_g['start_date']} {next_g['time_display']} {next_g['matchup']} "
+            f"({next_g['location']}) | TV: {next_g['tv']} | YouTube Live: {next_g.get('youtube_url', 'N/A')}"
+        )
+    if not items:
+        items.append(
+            "[Test Alert] Alabama MBB notification pipeline is active (TV channels, tip-off times, SEC Tournament, and YouTube live streams)."
+        )
+    return items
+
+
 def dispatch_notifications(
     changes: list[str],
     updated_ct: str,
     force_test: bool = False,
+    state_for_test: dict[str, Any] | None = None,
 ) -> bool:
     """Filter for TV/time/SEC Tournament/YouTube LIVE updates and send alerts."""
     if force_test:
-        alert_items = [
-            "[Test Alert] Alabama MBB notification pipeline is active (TV channels, tip-off times, SEC Tournament, and YouTube live streams)."
-        ]
+        alert_items = build_test_alert_items(state_for_test or {})
     else:
         alert_items = [
             c for c in changes if any(c.startswith(prefix) for prefix in ALERT_PREFIXES)
@@ -1324,7 +1349,8 @@ def main() -> int:
 
     if args.test_alert:
         log_step_start(8)
-        dispatch_notifications([], updated_ct, force_test=True)
+        prev_state = load_previous_state(STATE_PATH)
+        dispatch_notifications([], updated_ct, force_test=True, state_for_test=prev_state)
         print("\n[SUCCESS] Test alert generated cleanly.")
         return 0
 
