@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Alabama Men's Basketball 2026-27 Live Calendar</title>
+  <style>
+    :root {
+      --crimson: #9e1b32;
+      --crimson-dark: #7a1325;
+      --bg: #0f1115;
+      --card: #171a21;
+      --border: #2a2f3a;
+      --text: #f3f4f6;
+      --muted: #9ca3af;
+      --warn-bg: #3b2d12;
+      --warn-fg: #fbbf24;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+    }
+    header {
+      background: linear-gradient(135deg, var(--crimson), var(--crimson-dark));
+      padding: 2rem 1.25rem;
+      border-bottom: 1px solid rgba(255,255,255,0.12);
+    }
+    .wrap { max-width: 1120px; margin: 0 auto; }
+    h1 { margin: 0 0 0.4rem; font-size: 1.8rem; }
+    .subtitle { margin: 0; color: rgba(255,255,255,0.88); font-size: 0.98rem; }
+    .actions { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 1.25rem; }
+    .btn {
+      display: inline-block;
+      padding: 0.65rem 1.1rem;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.92rem;
+      cursor: pointer;
+      border: 1px solid rgba(255,255,255,0.28);
+      color: #fff;
+      background: rgba(0,0,0,0.22);
+    }
+    .btn.primary { background: #fff; color: var(--crimson-dark); border-color: #fff; }
+    main { padding: 1.5rem 1.25rem 3rem; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 1rem;
+      margin-bottom: 1.5rem;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1rem 1.15rem;
+    }
+    .card h2 { margin: 0 0 0.4rem; font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); }
+    .metric { font-size: 1.35rem; font-weight: 700; }
+    .small { font-size: 0.86rem; color: var(--muted); margin-top: 0.25rem; }
+    .url-box { display: flex; gap: 0.5rem; margin-top: 0.6rem; }
+    .url-box input {
+      flex: 1;
+      background: #0d0f13;
+      border: 1px solid var(--border);
+      color: var(--text);
+      padding: 0.5rem 0.7rem;
+      border-radius: 6px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 0.84rem;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      overflow: hidden;
+      font-size: 0.9rem;
+    }
+    th, td {
+      text-align: left;
+      padding: 0.68rem 0.75rem;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+    th { background: #1d212b; color: var(--muted); font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.04em; }
+    tr.played { opacity: 0.78; }
+    tr.sec-t { background: rgba(158, 27, 50, 0.14); }
+    .sub { font-size: 0.78rem; color: var(--muted); }
+    .badge {
+      display: inline-block;
+      padding: 0.12rem 0.45rem;
+      border-radius: 999px;
+      font-size: 0.72rem;
+      font-weight: 600;
+      margin-left: 0.3rem;
+      vertical-align: middle;
+    }
+    .badge.warn { background: var(--warn-bg); color: var(--warn-fg); }
+    .badge.crimson { background: var(--crimson); color: #fff; }
+    .yt-link {
+      color: #f87171;
+      text-decoration: none;
+      font-weight: 600;
+      white-space: nowrap;
+    }
+    .yt-link.live {
+      background: #dc2626;
+      color: #fff;
+      padding: 0.2rem 0.55rem;
+      border-radius: 6px;
+    }
+    .yt-link.muted { color: var(--muted); font-weight: 500; }
+    .yt-link:hover { text-decoration: underline; }
+    ul.log { margin: 0.4rem 0 0; padding-left: 1.15rem; font-size: 0.88rem; color: var(--muted); }
+    footer { text-align: center; color: var(--muted); font-size: 0.84rem; padding: 1rem; }
+    footer a { color: #f87171; }
+    @media (max-width: 780px) { table { display: block; overflow-x: auto; } }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <h1>Alabama Men's Basketball 2026-27 Live Calendar</h1>
+      <p class="subtitle">Auto-syncing calendar with TV channels, Central tip-off times, YouTube video &amp; live-stream links, and SEC Tournament updates.</p>
+      <div class="actions">
+        <a class="btn primary" href="webcal://rolltidehero.github.io/alabama-mbb-calendar/alabama-mbb-2026-27.ics">Subscribe (Apple / Outlook)</a>
+        <a class="btn" href="alabama-mbb-2026-27.ics">Download .ics File</a>
+        <a class="btn" href="https://calendar.google.com/calendar/u/0/r/settings/addbyurl" target="_blank" rel="noopener">Open Google Calendar Add-by-URL</a>
+      </div>
+    </div>
+  </header>
+  <main class="wrap">
+    <div class="grid">
+      <div class="card">
+        <h2>Total Events</h2>
+        <div class="metric">36 games</div>
+        <div class="small">Last checked: 2026-12-04 06:04 PM CT</div>
+      </div>
+      <div class="card">
+        <h2>YouTube Links</h2>
+        <div class="metric">10 direct videos</div>
+        <div class="small">Auto-checks YouTube Live at tip-off</div>
+      </div>
+      <div class="card">
+        <h2>Pending TV / Time</h2>
+        <div class="metric">7 games</div>
+        <div class="small">Checked weekly (+ daily in March)</div>
+      </div>
+      <div class="card">
+        <h2>SEC Tournament</h2>
+        <div class="metric">Tracking</div>
+        <div class="small">Mar 10–14, 2027 (Nashville)</div>
+      </div>
+    </div>
+
+    <div class="card" style="margin-bottom: 1.5rem;">
+      <h2>Calendar Subscription URL</h2>
+      <div class="url-box">
+        <input id="icsUrl" type="text" readonly value="https://rolltidehero.github.io/alabama-mbb-calendar/alabama-mbb-2026-27.ics">
+        <button class="btn" style="background: var(--crimson); border-color: var(--crimson);" onclick="navigator.clipboard.writeText(document.getElementById('icsUrl').value); this.textContent='Copied'; setTimeout(()=>this.textContent='Copy URL', 1500);">Copy URL</button>
+      </div>
+      <div class="small">In Google Calendar: Other calendars &rarr; + &rarr; From URL &rarr; paste the link above.</div>
+    </div>
+
+    <div class="card" style="margin-bottom: 1.5rem;">
+      <h2>Recent Automatic Updates</h2>
+      <ul class="log"><li>2026-12-04 06:04 PM CT: Initial calendar baseline generated from rolltide.com with YouTube video links.</li></ul>
+    </div>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Date</th>
+          <th>Time (CT)</th>
+          <th>Matchup</th>
+          <th>Location</th>
+          <th>TV Channel</th>
+          <th>Result</th>
+          <th>YouTube</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr class="played"><td>Thu, Oct 8, 2026</td><td>6:30 p.m. CT</td><td><strong>Furman (Exh.)</strong></td><td>Tuscaloosa, Ala.</td><td>Not televised </td><td>W 111-93</td><td><a class="yt-link muted" href="https://www.youtube.com/results?search_query=Alabama+vs+Furman+live&amp;sp=EgJAAQ%253D%253D" target="_blank" rel="noopener">Live at Tip-off</a></td></tr><tr class="played"><td>Thu, Oct 15, 2026</td><td>8 p.m. CT</td><td><strong>vs Ole Miss (Exh.)</strong><div class="sub">Ballin in Boutwell</div></td><td>Birmingham, Ala.</td><td>SEC Network </td><td>W 92-84</td><td><a class="yt-link" href="https://www.youtube.com/watch?v=9RLAWunmX00" target="_blank" rel="noopener" title="Alabama Basketball Exhibition Highlights 2026 (Furman, Ole Miss, Auburn) (Roll Tide Rewind)">Highlights</a></td></tr><tr class="played"><td>Thu, Oct 22, 2026</td><td>7 p.m. CT</td><td><strong>vs Auburn (Exh.)</strong><div class="sub">The Feud</div></td><td>Birmingham, Ala.</td><td>YouTube </td><td>W 87-85</td><td><a class="yt-link" href="https://www.youtube.com/watch?v=zr9vpKeB8mA" target="_blank" rel="noopener" title="IRON BOWL OF BASKETBALL PT. 2 🏆 Alabama Crimson Tide vs. Auburn Tigers | Full Game Highlights (ESPN)">Highlights</a></td></tr><tr class="played"><td>Tue, Nov 3, 2026</td><td>6:30 p.m. CT</td><td><strong>Sam Houston</strong></td><td>Tuscaloosa, Ala.</td><td>SEC Network+ </td><td>W 96-74</td><td><a class="yt-link" href="https://www.youtube.com/watch?v=GiGrJTeur74" target="_blank" rel="noopener" title="Sam Houston State Bearkats vs Alabama - Game Highlights - 11/03/2026 (Conference USA)">Highlights</a></td></tr><tr class="played"><td>Fri, Nov 6, 2026</td><td>6:30 p.m. CT</td><td><strong>Arkansas State</strong></td><td>Tuscaloosa, Ala.</td><td>SEC Network+ </td><td>W 101-86</td><td><a class="yt-link" href="https://www.youtube.com/watch?v=o5_tvQiM9ho" target="_blank" rel="noopener" title="Alabama Men&#x27;s Basketball I Game Highlights: Arkansas State (Alabama Crimson Tide)">Highlights</a></td></tr><tr class="played"><td>Mon, Nov 9, 2026</td><td>6:30 p.m. CT</td><td><strong>Oakland</strong></td><td>Tuscaloosa, Ala.</td><td>SEC Network+ </td><td>W 109-68</td><td><a class="yt-link" href="https://www.youtube.com/watch?v=6uLgIGI_pzM" target="_blank" rel="noopener" title="#18 Alabama vs Oakland Highlights | NCAA Men&#x27;s Basketball 2026 (Bác Ngọt Idol)">Highlights</a></td></tr><tr class="played"><td>Fri, Nov 13, 2026</td><td>8 p.m. CT</td><td><strong>Seton Hall</strong></td><td>Tuscaloosa, Ala.</td><td>SEC Network </td><td>W 82-76</td><td><a class="yt-link" href="https://www.youtube.com/watch?v=H06f7XDqbsQ" target="_blank" rel="noopener" title="Alabama Basketball 2026 Highlights (SHSU, Arkansas St., Oakland, Seton Hall, Kennesaw St.) (Roll Tide Rewind)">Highlights</a></td></tr><tr class="played"><td>Tue, Nov 17, 2026</td><td>6:30 p.m. CT</td><td><strong>Kennesaw State</strong></td><td>Tuscaloosa, Ala.</td><td>SEC Network+ </td><td>W 109-91</td><td><a class="yt-link" href="https://www.youtube.com/watch?v=4PdCnYkaEuI" target="_blank" rel="noopener" title="Alabama Basketball Defeats Kennesaw State 109-91 | Full Game Highlights (Alabama Crimson Tide)">Highlights</a></td></tr><tr class="played"><td>Tue, Nov 24, 2026</td><td>9 p.m. CT</td><td><strong>vs Baylor</strong><div class="sub">Players Era Festival</div></td><td>Las Vegas, Nev.</td><td>ESPN2 </td><td>L 63-68</td><td><a class="yt-link muted" href="https://www.youtube.com/results?search_query=Alabama+vs+Baylor+live&amp;sp=EgJAAQ%253D%253D" target="_blank" rel="noopener">Live at Tip-off</a></td></tr><tr class="played"><td>Thu, Nov 26, 2026</td><td>8 p.m. CT</td><td><strong>vs Kansas State</strong><div class="sub">Players Era Festival</div></td><td>Las Vegas, Nev.</td><td>ESPNU </td><td>W 104-91</td><td><a class="yt-link" href="https://www.youtube.com/watch?v=FiIh_U8oVbw" target="_blank" rel="noopener" title="Alabama Men&#x27;s Basketball I Players Era Festival Game Highlights: Kansas State (Alabama Crimson Tide)">Highlights</a></td></tr><tr class="played"><td>Fri, Nov 27, 2026</td><td>7:30 p.m. CT</td><td><strong>vs #17 Miami</strong><div class="sub">Players Era Festival</div></td><td>Las Vegas, Nev.</td><td>ESPNU </td><td>L 81-87</td><td><a class="yt-link" href="https://www.youtube.com/watch?v=N2JUYpr_cwI" target="_blank" rel="noopener" title="Miami vs. Alabama Game Highlights | 2026-27 ACC Men&#x27;s Basketball (ACC Digital Network)">Highlights</a></td></tr><tr class="played"><td>Wed, Dec 2, 2026</td><td>8:15 p.m. CT</td><td><strong>at #20 Miami</strong><div class="sub">SEC/ACC Challenge</div></td><td>Coral Gables, Fla.</td><td>ESPN </td><td>L 68-101</td><td><a class="yt-link" href="https://www.youtube.com/watch?v=0XRliXa2FMg" target="_blank" rel="noopener" title="Alabama vs. Miami Game Highlights | 2026-27 ACC Men’s Basketball (ACC Digital Network)">Highlights</a></td></tr><tr class=""><td>Tue, Dec 8, 2026</td><td>5:30 p.m. CT</td><td><strong>vs Houston</strong><div class="sub">Jimmy V Classic</div></td><td>New York, N.Y.</td><td>ESPN </td><td>&mdash;</td><td><a class="yt-link muted" href="https://www.youtube.com/results?search_query=Alabama+vs+Houston+live&amp;sp=EgJAAQ%253D%253D" target="_blank" rel="noopener">Live at Tip-off</a></td></tr><tr class=""><td>Sat, Dec 12, 2026</td><td>2:30 p.m. CT</td><td><strong>vs St. John&#x27;s</strong><div class="sub">C.M. Newton Classic</div></td><td>Birmingham, Ala.</td><td>ESPN </td><td>&mdash;</td><td><a class="yt-link muted" href="https://www.youtube.com/results?search_query=Alabama+vs+St.+John%27s+live&amp;sp=EgJAAQ%253D%253D" target="_blank" rel="noopener">Live at Tip-off</a></td></tr><tr class=""><td>Wed, Dec 16, 2026</td><td>6 p.m. CT</td><td><strong>at South Florida</strong></td><td>Tampa, Fla.</td><td>ESPN2 </td><td>&mdash;</td><td><a class="yt-link muted" href="https://www.youtube.com/results?search_query=Alabama+vs+South+Florida+live&amp;sp=EgJAAQ%253D%253D" target="_blank" rel="noopener">Live at Tip-off</a></td></tr><tr class=""><td>Mon, Dec 21, 2026</td><td>6 p.m. CT</td><td><strong>vs Iowa</strong></td><td>Des Moines, Iowa</td><td>Peacock </td><td>&mdash;</td><td><a class="yt-link muted" href="https://www.youtube.com/results?search_query=Alabama+vs+Iowa+live&amp;sp=EgJAAQ%253D%253D" target="_blank" rel="noopener">Live at Tip-off</a></td></tr><tr class=""><td>Tue, Dec 29, 2026</td><td>9 p.m. CT</td><td><strong>Samford</strong></td><td>Tuscaloosa, Ala.</td><td>SEC Network </td><td>&mdash;</td><td><a class="yt-link muted" href="https://www.youtube.com/results?search_query=Alabama+vs+Samford+live&amp;sp=EgJAAQ%253D%253D" target="_blank" rel="noopener">Live at Tip-off</a></td></tr><tr class=""><td>Sat, Jan 2, 2027</td><td>5 p.m. CT</td><td><strong>at Mississippi State</strong></td><td>Starkville, Miss.</td><td>SEC Network </td><td>&mdash;</td><td><a class="yt-link muted" href="https://www.youtube.com/results?search_query=Alabama+vs+Mississippi+State+live&amp;sp=EgJAAQ%253D%253D" target="_blank" rel="noopener">Live at Tip-off</a></td></tr><tr class=""><td>Tue, Jan 5, 2027</td><td>6 p.m. CT</td><td><strong>LSU</strong></td><td>Tuscaloosa, Ala.</td><td>SEC Network </td><td>&mdash;</td><td><a class="yt-link muted" href="https://www.youtube.com/results?search_query=Alabama+vs+LSU+live&amp;sp=EgJAAQ%253D%253D" target="_blank" rel="noopener">Live at Tip-off</a></td></tr><tr class=""><td>Sat, Jan 9, 2027</td><td>1 p.m. CT</td><td><strong>at Arkansas</strong></td><td>Fayetteville, Ark.</td><td>ESPN2 </td><td>&mdash;</td><td><a class="yt-link muted" href="https://www.youtube.com/results?search_query=Alabama+vs+Arkansas+live&amp;sp=EgJAAQ%253D%253D" target="_blank" rel="noopener">Live at Tip-off</a></td></tr><tr class=""><td>Wed, Jan 13, 2027</td><td>8 p.m. CT</td><td><strong>Ole Miss</strong></td><td>Tuscaloosa, Ala.</td><td>SEC Network </td><td>&mdash;</td><td><a class="yt-link muted" href="https://www.youtube.com/results?search_query=Alabama+vs+Ole+Miss+live&amp;sp=EgJAAQ%253D%253D" target="_blank" rel="noopener">Live at Tip-off</a></td></tr><tr class=""><td>Sat, Jan 16, 2027</td><td>12 p.m. CT</td><td><strong>Florida</strong></td><td>Tuscaloosa, Ala.</td><td>ESPN or ESPN2 <span class="badge warn">TV Flex</span></td><td>&mdash;</td><td><a class="yt-link muted" href="https://www.youtube.com/results?search_query=Alabama+vs+Florida+live&amp;sp=EgJAAQ%253D%253D" target="_blank" rel="noopener">Live at Tip-off</a></td></tr><tr class=""><td>Wed, Jan 20, 2027</td><td>5 p.m. CT</td><td><strong>at South Carolina</strong></td><td>Columbia, S.C.</td><td>SEC Network </td><td>&mdash;</td><td><a class="yt-link muted" href="https://www.youtube.com/results?search_query=Alabama+vs+South+Carolina+live&amp;sp=EgJAAQ%253D%253D" target="_blank" rel="noopener">Live at Tip-off</a></td></tr><tr class=""><td>Sat, Jan 23, 2027</td><td>7:30 p.m. CT</td><td><strong>Oklahoma</strong></td><td>Tuscaloosa, Ala.</td><td>SEC Network </td><td>&mdash;</td><td><a class="yt-link muted" href="https://www.youtube.com/results?search_query=Alabama+vs+Oklahoma+live&amp;sp=EgJAAQ%253D%253D" target="_blank" rel="noopener">Live at Tip-off</a></td></tr><tr class=""><td>Tue, Jan 26, 2027</td><td>8 p.m. CT</td><td><strong>at Missouri</strong></td><td>Columbia, Mo.</td><td>ESPN </td><td>&mdash;</td><td><a class="yt-link muted" href="https://www.youtube.com/results?search_query=Alabama+vs+Missouri+live&amp;sp=EgJAAQ%253D%253D" target="_blank" rel="noopener">Live at Tip-off</a></td></tr><tr class=""><td>Sat, Jan 30, 2027</td><td>5/5:30 p.m. CT</td><td><strong>Auburn</strong></td><td>Tuscaloosa, Ala.</td><td>ESPN or ESPN2 <span class="badge warn">TV Flex</span> <span class="badge warn">Time TBD</span></td><td>&mdash;</td><td><a class="yt-link muted" href="https://www.youtube.com/results?search_query=Alabama+vs+Auburn+live&amp;sp=EgJAAQ%253D%253D" target="_blank" rel="noopener">Live at Tip-off</a></td></tr><tr class=""><td>Sat, Feb 6, 2027</td><td>1 p.m. CT</td><td><strong>at Kentucky</strong></td><td>Lexington, Ky.</td><td>ESPN or ESPN2 <span class="badge warn">TV Flex</span></td><td>&mdash;</td><td><a class="yt-link muted" href="https://www.youtube.com/results?search_query=Alabama+vs+Kentucky+live&amp;sp=EgJAAQ%253D%253D" target="_blank" rel="noopener">Live at Tip-off</a></td></tr><tr class=""><td>Tue, Feb 9, 2027</td><td>6 p.m. CT</td><td><strong>at Texas</strong></td><td>Austin, Texas</td><td>ESPN </td><td>&mdash;</td><td><a class="yt-link muted" href="https://www.youtube.com/results?search_query=Alabama+vs+Texas+live&amp;sp=EgJAAQ%253D%253D" target="_blank" rel="noopener">Live at Tip-off</a></td></tr><tr class=""><td>Sat, Feb 13, 2027</td><td>7 p.m. CT</td><td><strong>Arkansas</strong></td><td>Tuscaloosa, Ala.</td><td>ESPN2 </td><td>&mdash;</td><td><a class="yt-link muted" href="https://www.youtube.com/results?search_query=Alabama+vs+Arkansas+live&amp;sp=EgJAAQ%253D%253D" target="_blank" rel="noopener">Live at Tip-off</a></td></tr><tr class=""><td>Tue, Feb 16, 2027</td><td>8 p.m. CT</td><td><strong>Mississippi State</strong></td><td>Tuscaloosa, Ala.</td><td>SEC Network </td><td>&mdash;</td><td><a class="yt-link muted" href="https://www.youtube.com/results?search_query=Alabama+vs+Mississippi+State+live&amp;sp=EgJAAQ%253D%253D" target="_blank" rel="noopener">Live at Tip-off</a></td></tr><tr class=""><td>Sat, Feb 20, 2027</td><td>1 p.m. CT</td><td><strong>at Tennessee</strong></td><td>Knoxville, Tenn.</td><td>ESPN or ESPN2 <span class="badge warn">TV Flex</span></td><td>&mdash;</td><td><a class="yt-link muted" href="https://www.youtube.com/results?search_query=Alabama+vs+Tennessee+live&amp;sp=EgJAAQ%253D%253D" target="_blank" rel="noopener">Live at Tip-off</a></td></tr><tr class=""><td>Tue, Feb 23, 2027</td><td>8 p.m. CT</td><td><strong>at Texas A&amp;M</strong></td><td>College Station, Texas</td><td>SEC Network </td><td>&mdash;</td><td><a class="yt-link muted" href="https://www.youtube.com/results?search_query=Alabama+vs+Texas+A%26M+live&amp;sp=EgJAAQ%253D%253D" target="_blank" rel="noopener">Live at Tip-off</a></td></tr><tr class=""><td>Sat, Feb 27, 2027</td><td>7:30 p.m. CT</td><td><strong>Vanderbilt</strong></td><td>Tuscaloosa, Ala.</td><td>ESPN or ESPN2 <span class="badge warn">TV Flex</span></td><td>&mdash;</td><td><a class="yt-link muted" href="https://www.youtube.com/results?search_query=Alabama+vs+Vanderbilt+live&amp;sp=EgJAAQ%253D%253D" target="_blank" rel="noopener">Live at Tip-off</a></td></tr><tr class=""><td>Wed, Mar 3, 2027</td><td>6 p.m. CT</td><td><strong>Georgia</strong></td><td>Tuscaloosa, Ala.</td><td>ESPN2 or ESPNU <span class="badge warn">TV Flex</span></td><td>&mdash;</td><td><a class="yt-link muted" href="https://www.youtube.com/results?search_query=Alabama+vs+Georgia+live&amp;sp=EgJAAQ%253D%253D" target="_blank" rel="noopener">Live at Tip-off</a></td></tr><tr class=""><td>Sat, Mar 6, 2027</td><td>5 p.m. CT</td><td><strong>at Auburn</strong></td><td>Auburn, Ala.</td><td>SEC Network </td><td>&mdash;</td><td><a class="yt-link muted" href="https://www.youtube.com/results?search_query=Alabama+vs+Auburn+live&amp;sp=EgJAAQ%253D%253D" target="_blank" rel="noopener">Live at Tip-off</a></td></tr><tr class="sec-t"><td>Mar 10–14, 2027</td><td>TBD</td><td><strong>vs SEC Tournament</strong><div class="sub">2027 SEC Tournament</div></td><td>Nashville, Tenn.</td><td>ESPN <span class="badge warn">Time TBD</span> <span class="badge crimson">SEC Tournament</span></td><td>&mdash;</td><td><a class="yt-link muted" href="https://www.youtube.com/results?search_query=Alabama+vs+SEC+Tournament+live&amp;sp=EgJAAQ%253D%253D" target="_blank" rel="noopener">Live at Tip-off</a></td></tr>
+      </tbody>
+    </table>
+  </main>
+  <footer>
+    Schedule sourced from <a href="https://rolltide.com/sports/mens-basketball/schedule" target="_blank" rel="noopener">Alabama Athletics (rolltide.com)</a>; game videos linked from YouTube.
+  </footer>
+</body>
+</html>

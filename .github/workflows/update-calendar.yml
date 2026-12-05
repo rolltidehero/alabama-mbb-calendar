@@ -1,0 +1,47 @@
+name: Update Alabama MBB Calendar
+
+on:
+  schedule:
+    # 1. Weekly check every Monday at 14:00 UTC (8:00 AM CST / 9:00 AM CDT) for TV & time confirmations
+    - cron: "0 14 * * 1"
+    # 2. Twice-daily check during SEC Tournament & March postseason (Mar 7-25) for bracket times
+    - cron: "0 14,22 7-25 3 *"
+    # 3. Tip-off & game-window YouTube check: every 30 min during basketball game hours (11 AM - 11 PM CT)
+    #    Exits in <1 second on non-game days via --gameday-only
+    - cron: "0,30 17-23,0-5 * 10-12,1-3 *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-calendar:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Run single-script calendar & YouTube updater
+        run: |
+          if [ "${{ github.event.schedule }}" = "0,30 17-23,0-5 * 10-12,1-3 *" ]; then
+            python3 update_calendar.py --gameday-only
+          else
+            python3 update_calendar.py
+          fi
+
+      - name: Commit and push updated calendar if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if git diff --quiet docs/alabama-mbb-2026-27.ics docs/schedule_state.json Alabama_MBB_2026-27.md; then
+            echo "No changes detected; skipping commit."
+          else
+            git add docs/ Alabama_MBB_2026-27.md
+            git commit -m "Update Alabama MBB 2026-27 calendar ($(date -u +'%Y-%m-%d %H:%M UTC'))"
+            git push
+          fi

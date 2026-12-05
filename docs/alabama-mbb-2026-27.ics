@@ -1,0 +1,721 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//rolltidehero//Alabama MBB 2026-27 Live Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Alabama Men's Basketball 2026-27
+X-WR-CALDESC:Auto-updating Alabama Men's Basketball schedule with TV channels, Central tip-off times, YouTube video links, and SEC Tournament updates from rolltide.com.
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:STANDARD
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+END:DAYLIGHT
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:bama-mbb-22065@rolltidehero.github.io
+DTSTAMP:20261205T000450Z
+DTSTART;TZID=America/Chicago:20261008T183000
+DTEND;TZID=America/Chicago:20261008T203000
+SUMMARY:Alabama MBB Furman (Exh.) - Not televised
+LOCATION:Tuscaloosa\, Ala.
+DESCRIPTION:TV: Not televised\nTip-off: 6:30 p.m. CT\nSite: Home (Tuscaloos
+ a\, Ala.)\nResult: W 111-93\nYouTube Live Search (updates at tip-off): htt
+ ps://www.youtube.com/results?search_query=Alabama+vs+Furman+live&sp=EgJAAQ
+ %253D%253D\nOfficial Schedule: https://rolltide.com/sports/mens-basketball
+ /schedule
+URL:https://www.youtube.com/results?search_query=Alabama+vs+Furman+live&sp=
+ EgJAAQ%253D%253D
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Alabama MBB Furman (Exh.) tips off in 30 min on Not televised
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bama-mbb-21856@rolltidehero.github.io
+DTSTAMP:20261205T000450Z
+DTSTART;TZID=America/Chicago:20261015T200000
+DTEND;TZID=America/Chicago:20261015T220000
+SUMMARY:Alabama MBB vs Ole Miss (Exh.) - SEC Network
+LOCATION:Birmingham\, Ala.
+DESCRIPTION:TV: SEC Network\nTip-off: 8 p.m. CT\nSite: Neutral (Birmingham\
+ , Ala.)\nEvent: Ballin in Boutwell\nResult: W 92-84\nYouTube Highlights: h
+ ttps://www.youtube.com/watch?v=9RLAWunmX00\nVideo: Alabama Basketball Exhi
+ bition Highlights 2026 (Furman\, Ole Miss\, Auburn) (Roll Tide Rewind)\nOf
+ ficial Schedule: https://rolltide.com/sports/mens-basketball/schedule
+URL:https://www.youtube.com/watch?v=9RLAWunmX00
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Alabama MBB vs Ole Miss (Exh.) tips off in 30 min on SEC Networ
+ k
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bama-mbb-22040@rolltidehero.github.io
+DTSTAMP:20261205T000450Z
+DTSTART;TZID=America/Chicago:20261022T190000
+DTEND;TZID=America/Chicago:20261022T210000
+SUMMARY:Alabama MBB vs Auburn (Exh.) - YouTube
+LOCATION:Birmingham\, Ala.
+DESCRIPTION:TV: YouTube\nTip-off: 7 p.m. CT\nSite: Neutral (Birmingham\, Al
+ a.)\nEvent: The Feud\nResult: W 87-85\nYouTube Highlights: https://www.you
+ tube.com/watch?v=zr9vpKeB8mA\nVideo: IRON BOWL OF BASKETBALL PT. 2 🏆 Al
+ abama Crimson Tide vs. Auburn Tigers | Full Game Highlights (ESPN)\nOffici
+ al Schedule: https://rolltide.com/sports/mens-basketball/schedule
+URL:https://www.youtube.com/watch?v=zr9vpKeB8mA
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Alabama MBB vs Auburn (Exh.) tips off in 30 min on YouTube
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bama-mbb-21842@rolltidehero.github.io
+DTSTAMP:20261205T000450Z
+DTSTART;TZID=America/Chicago:20261103T183000
+DTEND;TZID=America/Chicago:20261103T203000
+SUMMARY:Alabama MBB Sam Houston - SEC Network+
+LOCATION:Tuscaloosa\, Ala.
+DESCRIPTION:TV: SEC Network+\nTip-off: 6:30 p.m. CT\nSite: Home (Tuscaloosa
+ \, Ala.)\nResult: W 96-74\nYouTube Highlights: https://www.youtube.com/wat
+ ch?v=GiGrJTeur74\nVideo: Sam Houston State Bearkats vs Alabama - Game High
+ lights - 11/03/2026 (Conference USA)\nOfficial Schedule: https://rolltide.
+ com/sports/mens-basketball/schedule
+URL:https://www.youtube.com/watch?v=GiGrJTeur74
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Alabama MBB Sam Houston tips off in 30 min on SEC Network+
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bama-mbb-21843@rolltidehero.github.io
+DTSTAMP:20261205T000450Z
+DTSTART;TZID=America/Chicago:20261106T183000
+DTEND;TZID=America/Chicago:20261106T203000
+SUMMARY:Alabama MBB Arkansas State - SEC Network+
+LOCATION:Tuscaloosa\, Ala.
+DESCRIPTION:TV: SEC Network+\nTip-off: 6:30 p.m. CT\nSite: Home (Tuscaloosa
+ \, Ala.)\nResult: W 101-86\nYouTube Highlights: https://www.youtube.com/wa
+ tch?v=o5_tvQiM9ho\nVideo: Alabama Men's Basketball I Game Highlights: Arka
+ nsas State (Alabama Crimson Tide)\nOfficial Schedule: https://rolltide.com
+ /sports/mens-basketball/schedule
+URL:https://www.youtube.com/watch?v=o5_tvQiM9ho
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Alabama MBB Arkansas State tips off in 30 min on SEC Network+
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bama-mbb-21844@rolltidehero.github.io
+DTSTAMP:20261205T000450Z
+DTSTART;TZID=America/Chicago:20261109T183000
+DTEND;TZID=America/Chicago:20261109T203000
+SUMMARY:Alabama MBB Oakland - SEC Network+
+LOCATION:Tuscaloosa\, Ala.
+DESCRIPTION:TV: SEC Network+\nTip-off: 6:30 p.m. CT\nSite: Home (Tuscaloosa
+ \, Ala.)\nResult: W 109-68\nYouTube Highlights: https://www.youtube.com/wa
+ tch?v=6uLgIGI_pzM\nVideo: #18 Alabama vs Oakland Highlights | NCAA Men's B
+ asketball 2026 (Bác Ngọt Idol)\nOfficial Schedule: https://rolltide.com
+ /sports/mens-basketball/schedule
+URL:https://www.youtube.com/watch?v=6uLgIGI_pzM
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Alabama MBB Oakland tips off in 30 min on SEC Network+
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bama-mbb-21845@rolltidehero.github.io
+DTSTAMP:20261205T000450Z
+DTSTART;TZID=America/Chicago:20261113T200000
+DTEND;TZID=America/Chicago:20261113T220000
+SUMMARY:Alabama MBB Seton Hall - SEC Network
+LOCATION:Tuscaloosa\, Ala.
+DESCRIPTION:TV: SEC Network\nTip-off: 8 p.m. CT\nSite: Home (Tuscaloosa\, A
+ la.)\nResult: W 82-76\nYouTube Highlights: https://www.youtube.com/watch?v
+ =H06f7XDqbsQ\nVideo: Alabama Basketball 2026 Highlights (SHSU\, Arkansas S
+ t.\, Oakland\, Seton Hall\, Kennesaw St.) (Roll Tide Rewind)\nOfficial Sch
+ edule: https://rolltide.com/sports/mens-basketball/schedule
+URL:https://www.youtube.com/watch?v=H06f7XDqbsQ
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Alabama MBB Seton Hall tips off in 30 min on SEC Network
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bama-mbb-21846@rolltidehero.github.io
+DTSTAMP:20261205T000450Z
+DTSTART;TZID=America/Chicago:20261117T183000
+DTEND;TZID=America/Chicago:20261117T203000
+SUMMARY:Alabama MBB Kennesaw State - SEC Network+
+LOCATION:Tuscaloosa\, Ala.
+DESCRIPTION:TV: SEC Network+\nTip-off: 6:30 p.m. CT\nSite: Home (Tuscaloosa
+ \, Ala.)\nResult: W 109-91\nYouTube Highlights: https://www.youtube.com/wa
+ tch?v=4PdCnYkaEuI\nVideo: Alabama Basketball Defeats Kennesaw State 109-91
+  | Full Game Highlights (Alabama Crimson Tide)\nOfficial Schedule: https:/
+ /rolltide.com/sports/mens-basketball/schedule
+URL:https://www.youtube.com/watch?v=4PdCnYkaEuI
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Alabama MBB Kennesaw State tips off in 30 min on SEC Network+
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bama-mbb-21847@rolltidehero.github.io
+DTSTAMP:20261205T000450Z
+DTSTART;TZID=America/Chicago:20261124T210000
+DTEND;TZID=America/Chicago:20261124T230000
+SUMMARY:Alabama MBB vs Baylor - ESPN2
+LOCATION:Las Vegas\, Nev.
+DESCRIPTION:TV: ESPN2\nTip-off: 9 p.m. CT\nSite: Neutral (Las Vegas\, Nev.)
+ \nEvent: Players Era Festival\nResult: L 63-68\nYouTube Live Search (updat
+ es at tip-off): https://www.youtube.com/results?search_query=Alabama+vs+Ba
+ ylor+live&sp=EgJAAQ%253D%253D\nOfficial Schedule: https://rolltide.com/spo
+ rts/mens-basketball/schedule
+URL:https://www.youtube.com/results?search_query=Alabama+vs+Baylor+live&sp=
+ EgJAAQ%253D%253D
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Alabama MBB vs Baylor tips off in 30 min on ESPN2
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bama-mbb-21848@rolltidehero.github.io
+DTSTAMP:20261205T000450Z
+DTSTART;TZID=America/Chicago:20261126T200000
+DTEND;TZID=America/Chicago:20261126T220000
+SUMMARY:Alabama MBB vs Kansas State - ESPNU
+LOCATION:Las Vegas\, Nev.
+DESCRIPTION:TV: ESPNU\nTip-off: 8 p.m. CT\nSite: Neutral (Las Vegas\, Nev.)
+ \nEvent: Players Era Festival\nResult: W 104-91\nYouTube Highlights: https
+ ://www.youtube.com/watch?v=FiIh_U8oVbw\nVideo: Alabama Men's Basketball I 
+ Players Era Festival Game Highlights: Kansas State (Alabama Crimson Tide)\
+ nOfficial Schedule: https://rolltide.com/sports/mens-basketball/schedule
+URL:https://www.youtube.com/watch?v=FiIh_U8oVbw
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Alabama MBB vs Kansas State tips off in 30 min on ESPNU
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bama-mbb-21849@rolltidehero.github.io
+DTSTAMP:20261205T000450Z
+DTSTART;TZID=America/Chicago:20261127T193000
+DTEND;TZID=America/Chicago:20261127T213000
+SUMMARY:Alabama MBB vs #17 Miami - ESPNU
+LOCATION:Las Vegas\, Nev.
+DESCRIPTION:TV: ESPNU\nTip-off: 7:30 p.m. CT\nSite: Neutral (Las Vegas\, Ne
+ v.)\nEvent: Players Era Festival\nResult: L 81-87\nYouTube Highlights: htt
+ ps://www.youtube.com/watch?v=N2JUYpr_cwI\nVideo: Miami vs. Alabama Game Hi
+ ghlights | 2026-27 ACC Men's Basketball (ACC Digital Network)\nOfficial Sc
+ hedule: https://rolltide.com/sports/mens-basketball/schedule
+URL:https://www.youtube.com/watch?v=N2JUYpr_cwI
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Alabama MBB vs #17 Miami tips off in 30 min on ESPNU
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bama-mbb-21850@rolltidehero.github.io
+DTSTAMP:20261205T000450Z
+DTSTART;TZID=America/Chicago:20261202T201500
+DTEND;TZID=America/Chicago:20261202T221500
+SUMMARY:Alabama MBB at #20 Miami - ESPN
+LOCATION:Coral Gables\, Fla.
+DESCRIPTION:TV: ESPN\nTip-off: 8:15 p.m. CT\nSite: Away (Coral Gables\, Fla
+ .)\nEvent: SEC/ACC Challenge\nResult: L 68-101\nYouTube Highlights: https:
+ //www.youtube.com/watch?v=0XRliXa2FMg\nVideo: Alabama vs. Miami Game Highl
+ ights | 2026-27 ACC Men’s Basketball (ACC Digital Network)\nOfficial Sch
+ edule: https://rolltide.com/sports/mens-basketball/schedule
+URL:https://www.youtube.com/watch?v=0XRliXa2FMg
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Alabama MBB at #20 Miami tips off in 30 min on ESPN
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bama-mbb-21851@rolltidehero.github.io
+DTSTAMP:20261205T000450Z
+DTSTART;TZID=America/Chicago:20261208T173000
+DTEND;TZID=America/Chicago:20261208T193000
+SUMMARY:Alabama MBB vs Houston - ESPN
+LOCATION:New York\, N.Y.
+DESCRIPTION:TV: ESPN\nTip-off: 5:30 p.m. CT\nSite: Neutral (New York\, N.Y.
+ )\nEvent: Jimmy V Classic\nYouTube Live Search (updates at tip-off): https
+ ://www.youtube.com/results?search_query=Alabama+vs+Houston+live&sp=EgJAAQ%
+ 253D%253D\nOfficial Schedule: https://rolltide.com/sports/mens-basketball/
+ schedule
+URL:https://www.youtube.com/results?search_query=Alabama+vs+Houston+live&sp
+ =EgJAAQ%253D%253D
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Alabama MBB vs Houston tips off in 30 min on ESPN
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bama-mbb-21852@rolltidehero.github.io
+DTSTAMP:20261205T000450Z
+DTSTART;TZID=America/Chicago:20261212T143000
+DTEND;TZID=America/Chicago:20261212T163000
+SUMMARY:Alabama MBB vs St. John's - ESPN
+LOCATION:Birmingham\, Ala.
+DESCRIPTION:TV: ESPN\nTip-off: 2:30 p.m. CT\nSite: Neutral (Birmingham\, Al
+ a.)\nEvent: C.M. Newton Classic\nYouTube Live Search (updates at tip-off):
+  https://www.youtube.com/results?search_query=Alabama+vs+St.+John%27s+live
+ &sp=EgJAAQ%253D%253D\nOfficial Schedule: https://rolltide.com/sports/mens-
+ basketball/schedule
+URL:https://www.youtube.com/results?search_query=Alabama+vs+St.+John%27s+li
+ ve&sp=EgJAAQ%253D%253D
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Alabama MBB vs St. John's tips off in 30 min on ESPN
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bama-mbb-21853@rolltidehero.github.io
+DTSTAMP:20261205T000450Z
+DTSTART;TZID=America/Chicago:20261216T180000
+DTEND;TZID=America/Chicago:20261216T200000
+SUMMARY:Alabama MBB at South Florida - ESPN2
+LOCATION:Tampa\, Fla.
+DESCRIPTION:TV: ESPN2\nTip-off: 6 p.m. CT\nSite: Away (Tampa\, Fla.)\nYouTu
+ be Live Search (updates at tip-off): https://www.youtube.com/results?searc
+ h_query=Alabama+vs+South+Florida+live&sp=EgJAAQ%253D%253D\nOfficial Schedu
+ le: https://rolltide.com/sports/mens-basketball/schedule
+URL:https://www.youtube.com/results?search_query=Alabama+vs+South+Florida+l
+ ive&sp=EgJAAQ%253D%253D
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Alabama MBB at South Florida tips off in 30 min on ESPN2
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bama-mbb-21854@rolltidehero.github.io
+DTSTAMP:20261205T000450Z
+DTSTART;TZID=America/Chicago:20261221T180000
+DTEND;TZID=America/Chicago:20261221T200000
+SUMMARY:Alabama MBB vs Iowa - Peacock
+LOCATION:Des Moines\, Iowa
+DESCRIPTION:TV: Peacock\nTip-off: 6 p.m. CT\nSite: Neutral (Des Moines\, Io
+ wa)\nYouTube Live Search (updates at tip-off): https://www.youtube.com/res
+ ults?search_query=Alabama+vs+Iowa+live&sp=EgJAAQ%253D%253D\nOfficial Sched
+ ule: https://rolltide.com/sports/mens-basketball/schedule
+URL:https://www.youtube.com/results?search_query=Alabama+vs+Iowa+live&sp=Eg
+ JAAQ%253D%253D
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Alabama MBB vs Iowa tips off in 30 min on Peacock
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bama-mbb-21855@rolltidehero.github.io
+DTSTAMP:20261205T000450Z
+DTSTART;TZID=America/Chicago:20261229T210000
+DTEND;TZID=America/Chicago:20261229T230000
+SUMMARY:Alabama MBB Samford - SEC Network
+LOCATION:Tuscaloosa\, Ala.
+DESCRIPTION:TV: SEC Network\nTip-off: 9 p.m. CT\nSite: Home (Tuscaloosa\, A
+ la.)\nYouTube Live Search (updates at tip-off): https://www.youtube.com/re
+ sults?search_query=Alabama+vs+Samford+live&sp=EgJAAQ%253D%253D\nOfficial S
+ chedule: https://rolltide.com/sports/mens-basketball/schedule
+URL:https://www.youtube.com/results?search_query=Alabama+vs+Samford+live&sp
+ =EgJAAQ%253D%253D
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Alabama MBB Samford tips off in 30 min on SEC Network
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bama-mbb-21891@rolltidehero.github.io
+DTSTAMP:20261205T000450Z
+DTSTART;TZID=America/Chicago:20270102T170000
+DTEND;TZID=America/Chicago:20270102T190000
+SUMMARY:Alabama MBB at Mississippi State - SEC Network
+LOCATION:Starkville\, Miss.
+DESCRIPTION:TV: SEC Network\nTip-off: 5 p.m. CT\nSite: Away (Starkville\, M
+ iss.)\nYouTube Live Search (updates at tip-off): https://www.youtube.com/r
+ esults?search_query=Alabama+vs+Mississippi+State+live&sp=EgJAAQ%253D%253D\
+ nOfficial Schedule: https://rolltide.com/sports/mens-basketball/schedule
+URL:https://www.youtube.com/results?search_query=Alabama+vs+Mississippi+Sta
+ te+live&sp=EgJAAQ%253D%253D
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Alabama MBB at Mississippi State tips off in 30 min on SEC Netw
+ ork
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bama-mbb-21892@rolltidehero.github.io
+DTSTAMP:20261205T000450Z
+DTSTART;TZID=America/Chicago:20270105T180000
+DTEND;TZID=America/Chicago:20270105T200000
+SUMMARY:Alabama MBB LSU - SEC Network
+LOCATION:Tuscaloosa\, Ala.
+DESCRIPTION:TV: SEC Network\nTip-off: 6 p.m. CT\nSite: Home (Tuscaloosa\, A
+ la.)\nYouTube Live Search (updates at tip-off): https://www.youtube.com/re
+ sults?search_query=Alabama+vs+LSU+live&sp=EgJAAQ%253D%253D\nOfficial Sched
+ ule: https://rolltide.com/sports/mens-basketball/schedule
+URL:https://www.youtube.com/results?search_query=Alabama+vs+LSU+live&sp=EgJ
+ AAQ%253D%253D
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Alabama MBB LSU tips off in 30 min on SEC Network
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bama-mbb-21893@rolltidehero.github.io
+DTSTAMP:20261205T000450Z
+DTSTART;TZID=America/Chicago:20270109T130000
+DTEND;TZID=America/Chicago:20270109T150000
+SUMMARY:Alabama MBB at Arkansas - ESPN2
+LOCATION:Fayetteville\, Ark.
+DESCRIPTION:TV: ESPN2\nTip-off: 1 p.m. CT\nSite: Away (Fayetteville\, Ark.)
+ \nYouTube Live Search (updates at tip-off): https://www.youtube.com/result
+ s?search_query=Alabama+vs+Arkansas+live&sp=EgJAAQ%253D%253D\nOfficial Sche
+ dule: https://rolltide.com/sports/mens-basketball/schedule
+URL:https://www.youtube.com/results?search_query=Alabama+vs+Arkansas+live&s
+ p=EgJAAQ%253D%253D
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Alabama MBB at Arkansas tips off in 30 min on ESPN2
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bama-mbb-21894@rolltidehero.github.io
+DTSTAMP:20261205T000450Z
+DTSTART;TZID=America/Chicago:20270113T200000
+DTEND;TZID=America/Chicago:20270113T220000
+SUMMARY:Alabama MBB Ole Miss - SEC Network
+LOCATION:Tuscaloosa\, Ala.
+DESCRIPTION:TV: SEC Network\nTip-off: 8 p.m. CT\nSite: Home (Tuscaloosa\, A
+ la.)\nYouTube Live Search (updates at tip-off): https://www.youtube.com/re
+ sults?search_query=Alabama+vs+Ole+Miss+live&sp=EgJAAQ%253D%253D\nOfficial 
+ Schedule: https://rolltide.com/sports/mens-basketball/schedule
+URL:https://www.youtube.com/results?search_query=Alabama+vs+Ole+Miss+live&s
+ p=EgJAAQ%253D%253D
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Alabama MBB Ole Miss tips off in 30 min on SEC Network
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bama-mbb-21895@rolltidehero.github.io
+DTSTAMP:20261205T000450Z
+DTSTART;TZID=America/Chicago:20270116T120000
+DTEND;TZID=America/Chicago:20270116T140000
+SUMMARY:Alabama MBB Florida - ESPN or ESPN2
+LOCATION:Tuscaloosa\, Ala.
+DESCRIPTION:TV: ESPN or ESPN2\nTip-off: 12 p.m. CT\nSite: Home (Tuscaloosa\
+ , Ala.)\nYouTube Live Search (updates at tip-off): https://www.youtube.com
+ /results?search_query=Alabama+vs+Florida+live&sp=EgJAAQ%253D%253D\nNote: T
+ V channel or tip-off time is still subject to confirmation.\nOfficial Sche
+ dule: https://rolltide.com/sports/mens-basketball/schedule
+URL:https://www.youtube.com/results?search_query=Alabama+vs+Florida+live&sp
+ =EgJAAQ%253D%253D
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Alabama MBB Florida tips off in 30 min on ESPN or ESPN2
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bama-mbb-21896@rolltidehero.github.io
+DTSTAMP:20261205T000450Z
+DTSTART;TZID=America/Chicago:20270120T170000
+DTEND;TZID=America/Chicago:20270120T190000
+SUMMARY:Alabama MBB at South Carolina - SEC Network
+LOCATION:Columbia\, S.C.
+DESCRIPTION:TV: SEC Network\nTip-off: 5 p.m. CT\nSite: Away (Columbia\, S.C
+ .)\nYouTube Live Search (updates at tip-off): https://www.youtube.com/resu
+ lts?search_query=Alabama+vs+South+Carolina+live&sp=EgJAAQ%253D%253D\nOffic
+ ial Schedule: https://rolltide.com/sports/mens-basketball/schedule
+URL:https://www.youtube.com/results?search_query=Alabama+vs+South+Carolina+
+ live&sp=EgJAAQ%253D%253D
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Alabama MBB at South Carolina tips off in 30 min on SEC Network
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bama-mbb-21897@rolltidehero.github.io
+DTSTAMP:20261205T000450Z
+DTSTART;TZID=America/Chicago:20270123T193000
+DTEND;TZID=America/Chicago:20270123T213000
+SUMMARY:Alabama MBB Oklahoma - SEC Network
+LOCATION:Tuscaloosa\, Ala.
+DESCRIPTION:TV: SEC Network\nTip-off: 7:30 p.m. CT\nSite: Home (Tuscaloosa\
+ , Ala.)\nYouTube Live Search (updates at tip-off): https://www.youtube.com
+ /results?search_query=Alabama+vs+Oklahoma+live&sp=EgJAAQ%253D%253D\nOffici
+ al Schedule: https://rolltide.com/sports/mens-basketball/schedule
+URL:https://www.youtube.com/results?search_query=Alabama+vs+Oklahoma+live&s
+ p=EgJAAQ%253D%253D
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Alabama MBB Oklahoma tips off in 30 min on SEC Network
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bama-mbb-21898@rolltidehero.github.io
+DTSTAMP:20261205T000450Z
+DTSTART;TZID=America/Chicago:20270126T200000
+DTEND;TZID=America/Chicago:20270126T220000
+SUMMARY:Alabama MBB at Missouri - ESPN
+LOCATION:Columbia\, Mo.
+DESCRIPTION:TV: ESPN\nTip-off: 8 p.m. CT\nSite: Away (Columbia\, Mo.)\nYouT
+ ube Live Search (updates at tip-off): https://www.youtube.com/results?sear
+ ch_query=Alabama+vs+Missouri+live&sp=EgJAAQ%253D%253D\nOfficial Schedule: 
+ https://rolltide.com/sports/mens-basketball/schedule
+URL:https://www.youtube.com/results?search_query=Alabama+vs+Missouri+live&s
+ p=EgJAAQ%253D%253D
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Alabama MBB at Missouri tips off in 30 min on ESPN
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bama-mbb-21899@rolltidehero.github.io
+DTSTAMP:20261205T000450Z
+DTSTART;TZID=America/Chicago:20270130T170000
+DTEND;TZID=America/Chicago:20270130T190000
+SUMMARY:Alabama MBB Auburn - ESPN or ESPN2 (5/5:30 p.m. CT)
+LOCATION:Tuscaloosa\, Ala.
+DESCRIPTION:TV: ESPN or ESPN2\nTip-off: 5/5:30 p.m. CT\nSite: Home (Tuscalo
+ osa\, Ala.)\nYouTube Live Search (updates at tip-off): https://www.youtube
+ .com/results?search_query=Alabama+vs+Auburn+live&sp=EgJAAQ%253D%253D\nNote
+ : TV channel or tip-off time is still subject to confirmation.\nOfficial S
+ chedule: https://rolltide.com/sports/mens-basketball/schedule
+URL:https://www.youtube.com/results?search_query=Alabama+vs+Auburn+live&sp=
+ EgJAAQ%253D%253D
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Alabama MBB Auburn tips off in 30 min on ESPN or ESPN2
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bama-mbb-21900@rolltidehero.github.io
+DTSTAMP:20261205T000450Z
+DTSTART;TZID=America/Chicago:20270206T130000
+DTEND;TZID=America/Chicago:20270206T150000
+SUMMARY:Alabama MBB at Kentucky - ESPN or ESPN2
+LOCATION:Lexington\, Ky.
+DESCRIPTION:TV: ESPN or ESPN2\nTip-off: 1 p.m. CT\nSite: Away (Lexington\, 
+ Ky.)\nYouTube Live Search (updates at tip-off): https://www.youtube.com/re
+ sults?search_query=Alabama+vs+Kentucky+live&sp=EgJAAQ%253D%253D\nNote: TV 
+ channel or tip-off time is still subject to confirmation.\nOfficial Schedu
+ le: https://rolltide.com/sports/mens-basketball/schedule
+URL:https://www.youtube.com/results?search_query=Alabama+vs+Kentucky+live&s
+ p=EgJAAQ%253D%253D
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Alabama MBB at Kentucky tips off in 30 min on ESPN or ESPN2
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bama-mbb-21901@rolltidehero.github.io
+DTSTAMP:20261205T000450Z
+DTSTART;TZID=America/Chicago:20270209T180000
+DTEND;TZID=America/Chicago:20270209T200000
+SUMMARY:Alabama MBB at Texas - ESPN
+LOCATION:Austin\, Texas
+DESCRIPTION:TV: ESPN\nTip-off: 6 p.m. CT\nSite: Away (Austin\, Texas)\nYouT
+ ube Live Search (updates at tip-off): https://www.youtube.com/results?sear
+ ch_query=Alabama+vs+Texas+live&sp=EgJAAQ%253D%253D\nOfficial Schedule: htt
+ ps://rolltide.com/sports/mens-basketball/schedule
+URL:https://www.youtube.com/results?search_query=Alabama+vs+Texas+live&sp=E
+ gJAAQ%253D%253D
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Alabama MBB at Texas tips off in 30 min on ESPN
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bama-mbb-21902@rolltidehero.github.io
+DTSTAMP:20261205T000450Z
+DTSTART;TZID=America/Chicago:20270213T190000
+DTEND;TZID=America/Chicago:20270213T210000
+SUMMARY:Alabama MBB Arkansas - ESPN2
+LOCATION:Tuscaloosa\, Ala.
+DESCRIPTION:TV: ESPN2\nTip-off: 7 p.m. CT\nSite: Home (Tuscaloosa\, Ala.)\n
+ YouTube Live Search (updates at tip-off): https://www.youtube.com/results?
+ search_query=Alabama+vs+Arkansas+live&sp=EgJAAQ%253D%253D\nOfficial Schedu
+ le: https://rolltide.com/sports/mens-basketball/schedule
+URL:https://www.youtube.com/results?search_query=Alabama+vs+Arkansas+live&s
+ p=EgJAAQ%253D%253D
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Alabama MBB Arkansas tips off in 30 min on ESPN2
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bama-mbb-21903@rolltidehero.github.io
+DTSTAMP:20261205T000450Z
+DTSTART;TZID=America/Chicago:20270216T200000
+DTEND;TZID=America/Chicago:20270216T220000
+SUMMARY:Alabama MBB Mississippi State - SEC Network
+LOCATION:Tuscaloosa\, Ala.
+DESCRIPTION:TV: SEC Network\nTip-off: 8 p.m. CT\nSite: Home (Tuscaloosa\, A
+ la.)\nYouTube Live Search (updates at tip-off): https://www.youtube.com/re
+ sults?search_query=Alabama+vs+Mississippi+State+live&sp=EgJAAQ%253D%253D\n
+ Official Schedule: https://rolltide.com/sports/mens-basketball/schedule
+URL:https://www.youtube.com/results?search_query=Alabama+vs+Mississippi+Sta
+ te+live&sp=EgJAAQ%253D%253D
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Alabama MBB Mississippi State tips off in 30 min on SEC Network
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bama-mbb-21904@rolltidehero.github.io
+DTSTAMP:20261205T000450Z
+DTSTART;TZID=America/Chicago:20270220T130000
+DTEND;TZID=America/Chicago:20270220T150000
+SUMMARY:Alabama MBB at Tennessee - ESPN or ESPN2
+LOCATION:Knoxville\, Tenn.
+DESCRIPTION:TV: ESPN or ESPN2\nTip-off: 1 p.m. CT\nSite: Away (Knoxville\, 
+ Tenn.)\nYouTube Live Search (updates at tip-off): https://www.youtube.com/
+ results?search_query=Alabama+vs+Tennessee+live&sp=EgJAAQ%253D%253D\nNote: 
+ TV channel or tip-off time is still subject to confirmation.\nOfficial Sch
+ edule: https://rolltide.com/sports/mens-basketball/schedule
+URL:https://www.youtube.com/results?search_query=Alabama+vs+Tennessee+live&
+ sp=EgJAAQ%253D%253D
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Alabama MBB at Tennessee tips off in 30 min on ESPN or ESPN2
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bama-mbb-21905@rolltidehero.github.io
+DTSTAMP:20261205T000450Z
+DTSTART;TZID=America/Chicago:20270223T200000
+DTEND;TZID=America/Chicago:20270223T220000
+SUMMARY:Alabama MBB at Texas A&M - SEC Network
+LOCATION:College Station\, Texas
+DESCRIPTION:TV: SEC Network\nTip-off: 8 p.m. CT\nSite: Away (College Statio
+ n\, Texas)\nYouTube Live Search (updates at tip-off): https://www.youtube.
+ com/results?search_query=Alabama+vs+Texas+A%26M+live&sp=EgJAAQ%253D%253D\n
+ Official Schedule: https://rolltide.com/sports/mens-basketball/schedule
+URL:https://www.youtube.com/results?search_query=Alabama+vs+Texas+A%26M+liv
+ e&sp=EgJAAQ%253D%253D
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Alabama MBB at Texas A&M tips off in 30 min on SEC Network
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bama-mbb-21906@rolltidehero.github.io
+DTSTAMP:20261205T000450Z
+DTSTART;TZID=America/Chicago:20270227T193000
+DTEND;TZID=America/Chicago:20270227T213000
+SUMMARY:Alabama MBB Vanderbilt - ESPN or ESPN2
+LOCATION:Tuscaloosa\, Ala.
+DESCRIPTION:TV: ESPN or ESPN2\nTip-off: 7:30 p.m. CT\nSite: Home (Tuscaloos
+ a\, Ala.)\nYouTube Live Search (updates at tip-off): https://www.youtube.c
+ om/results?search_query=Alabama+vs+Vanderbilt+live&sp=EgJAAQ%253D%253D\nNo
+ te: TV channel or tip-off time is still subject to confirmation.\nOfficial
+  Schedule: https://rolltide.com/sports/mens-basketball/schedule
+URL:https://www.youtube.com/results?search_query=Alabama+vs+Vanderbilt+live
+ &sp=EgJAAQ%253D%253D
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Alabama MBB Vanderbilt tips off in 30 min on ESPN or ESPN2
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bama-mbb-21907@rolltidehero.github.io
+DTSTAMP:20261205T000450Z
+DTSTART;TZID=America/Chicago:20270303T180000
+DTEND;TZID=America/Chicago:20270303T200000
+SUMMARY:Alabama MBB Georgia - ESPN2 or ESPNU
+LOCATION:Tuscaloosa\, Ala.
+DESCRIPTION:TV: ESPN2 or ESPNU\nTip-off: 6 p.m. CT\nSite: Home (Tuscaloosa\
+ , Ala.)\nYouTube Live Search (updates at tip-off): https://www.youtube.com
+ /results?search_query=Alabama+vs+Georgia+live&sp=EgJAAQ%253D%253D\nNote: T
+ V channel or tip-off time is still subject to confirmation.\nOfficial Sche
+ dule: https://rolltide.com/sports/mens-basketball/schedule
+URL:https://www.youtube.com/results?search_query=Alabama+vs+Georgia+live&sp
+ =EgJAAQ%253D%253D
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Alabama MBB Georgia tips off in 30 min on ESPN2 or ESPNU
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bama-mbb-21908@rolltidehero.github.io
+DTSTAMP:20261205T000450Z
+DTSTART;TZID=America/Chicago:20270306T170000
+DTEND;TZID=America/Chicago:20270306T190000
+SUMMARY:Alabama MBB at Auburn - SEC Network
+LOCATION:Auburn\, Ala.
+DESCRIPTION:TV: SEC Network\nTip-off: 5 p.m. CT\nSite: Away (Auburn\, Ala.)
+ \nYouTube Live Search (updates at tip-off): https://www.youtube.com/result
+ s?search_query=Alabama+vs+Auburn+live&sp=EgJAAQ%253D%253D\nOfficial Schedu
+ le: https://rolltide.com/sports/mens-basketball/schedule
+URL:https://www.youtube.com/results?search_query=Alabama+vs+Auburn+live&sp=
+ EgJAAQ%253D%253D
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Alabama MBB at Auburn tips off in 30 min on SEC Network
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bama-mbb-21909@rolltidehero.github.io
+DTSTAMP:20261205T000450Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270315
+SUMMARY:Alabama MBB vs SEC Tournament - ESPN (Time TBD)
+LOCATION:Nashville\, Tenn.
+DESCRIPTION:TV: ESPN\nTip-off: TBD\nSite: Neutral (Nashville\, Tenn.)\nEven
+ t: 2027 SEC Tournament\nYouTube Live Search (updates at tip-off): https://
+ www.youtube.com/results?search_query=Alabama+vs+SEC+Tournament+live&sp=EgJ
+ AAQ%253D%253D\nNote: TV channel or tip-off time is still subject to confir
+ mation.\nOfficial Schedule: https://rolltide.com/sports/mens-basketball/sc
+ hedule
+URL:https://www.youtube.com/results?search_query=Alabama+vs+SEC+Tournament+
+ live&sp=EgJAAQ%253D%253D
+END:VEVENT
+END:VCALENDAR
