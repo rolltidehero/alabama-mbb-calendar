@@ -3,11 +3,11 @@
 - Live Calendar Feed (.ics): https://rolltidehero.github.io/alabama-mbb-calendar/alabama-mbb-2026-27.ics
 - Subscribe Link (webcal): webcal://rolltidehero.github.io/alabama-mbb-calendar/alabama-mbb-2026-27.ics
 - Official Source: https://rolltide.com/sports/mens-basketball/schedule
-- Last Checked: 2026-12-04 06:04 PM CT
+- Last Checked: 2026-12-07 09:21 PM CT
 
 | Date | Time (CT) | Matchup | Location | TV | Result | YouTube |
 |---|---|---|---|---|---|---|
-| Thu Oct 8, 2026 | 6:30 p.m. CT | Furman (Exh.) | Tuscaloosa, Ala. | Not televised | W 111-93 | [Live Search](https://www.youtube.com/results?search_query=Alabama+vs+Furman+live&sp=EgJAAQ%253D%253D) |
+| Thu Oct 8, 2026 | 6:30 p.m. CT | Furman (Exh.) | Tuscaloosa, Ala. | Not televised | W 111-93 | [Highlights](https://www.youtube.com/watch?v=9RLAWunmX00) |
 | Thu Oct 15, 2026 | 8 p.m. CT | vs Ole Miss (Exh.) | Birmingham, Ala. | SEC Network | W 92-84 | [Highlights](https://www.youtube.com/watch?v=9RLAWunmX00) |
 | Thu Oct 22, 2026 | 7 p.m. CT | vs Auburn (Exh.) | Birmingham, Ala. | YouTube | W 87-85 | [Highlights](https://www.youtube.com/watch?v=zr9vpKeB8mA) |
 | Tue Nov 3, 2026 | 6:30 p.m. CT | Sam Houston | Tuscaloosa, Ala. | SEC Network+ | W 96-74 | [Highlights](https://www.youtube.com/watch?v=GiGrJTeur74) |
@@ -15,11 +15,11 @@
 | Mon Nov 9, 2026 | 6:30 p.m. CT | Oakland | Tuscaloosa, Ala. | SEC Network+ | W 109-68 | [Highlights](https://www.youtube.com/watch?v=6uLgIGI_pzM) |
 | Fri Nov 13, 2026 | 8 p.m. CT | Seton Hall | Tuscaloosa, Ala. | SEC Network | W 82-76 | [Highlights](https://www.youtube.com/watch?v=H06f7XDqbsQ) |
 | Tue Nov 17, 2026 | 6:30 p.m. CT | Kennesaw State | Tuscaloosa, Ala. | SEC Network+ | W 109-91 | [Highlights](https://www.youtube.com/watch?v=4PdCnYkaEuI) |
-| Tue Nov 24, 2026 | 9 p.m. CT | vs Baylor | Las Vegas, Nev. | ESPN2 | L 63-68 | [Live Search](https://www.youtube.com/results?search_query=Alabama+vs+Baylor+live&sp=EgJAAQ%253D%253D) |
+| Tue Nov 24, 2026 | 9 p.m. CT | vs Baylor | Las Vegas, Nev. | ESPN2 | L 63-68 | [Highlights](https://www.youtube.com/watch?v=xZfBJ8A7LGk) |
 | Thu Nov 26, 2026 | 8 p.m. CT | vs Kansas State | Las Vegas, Nev. | ESPNU | W 104-91 | [Highlights](https://www.youtube.com/watch?v=FiIh_U8oVbw) |
 | Fri Nov 27, 2026 | 7:30 p.m. CT | vs #17 Miami | Las Vegas, Nev. | ESPNU | L 81-87 | [Highlights](https://www.youtube.com/watch?v=N2JUYpr_cwI) |
 | Wed Dec 2, 2026 | 8:15 p.m. CT | at #20 Miami | Coral Gables, Fla. | ESPN | L 68-101 | [Highlights](https://www.youtube.com/watch?v=0XRliXa2FMg) |
-| Tue Dec 8, 2026 | 5:30 p.m. CT | vs Houston | New York, N.Y. | ESPN | - | [Live Search](https://www.youtube.com/results?search_query=Alabama+vs+Houston+live&sp=EgJAAQ%253D%253D) |
+| Tue Dec 8, 2026 | 5:30 p.m. CT | vs #1 Houston | New York, N.Y. | ESPN | - | [Live Search](https://www.youtube.com/results?search_query=Alabama+vs+Houston+live&sp=EgJAAQ%253D%253D) |
 | Sat Dec 12, 2026 | 2:30 p.m. CT | vs St. John's | Birmingham, Ala. | ESPN | - | [Live Search](https://www.youtube.com/results?search_query=Alabama+vs+St.+John%27s+live&sp=EgJAAQ%253D%253D) |
 | Wed Dec 16, 2026 | 6 p.m. CT | at South Florida | Tampa, Fla. | ESPN2 | - | [Live Search](https://www.youtube.com/results?search_query=Alabama+vs+South+Florida+live&sp=EgJAAQ%253D%253D) |
 | Mon Dec 21, 2026 | 6 p.m. CT | vs Iowa | Des Moines, Iowa | Peacock | - | [Live Search](https://www.youtube.com/results?search_query=Alabama+vs+Iowa+live&sp=EgJAAQ%253D%253D) |

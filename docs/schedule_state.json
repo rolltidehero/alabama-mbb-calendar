@@ -1,9 +1,12 @@
 {
-  "last_checked_utc": "2026-12-05T00:04:50.827951+00:00",
-  "last_checked_ct": "2026-12-04 06:04 PM CT",
+  "last_checked_utc": "2026-12-08T03:21:17.170167+00:00",
+  "last_checked_ct": "2026-12-07 09:21 PM CT",
   "source_url": "https://rolltide.com/sports/mens-basketball/schedule",
   "game_count": 36,
   "recent_changes": [
+    "2026-12-07 09:21 PM CT: [YouTube Video] 2026-10-08 Furman (Exh.): https://www.youtube.com/watch?v=9RLAWunmX00",
+    "2026-12-07 09:21 PM CT: [YouTube Video] 2026-11-24 vs Baylor: https://www.youtube.com/watch?v=xZfBJ8A7LGk",
+    "2026-12-07 09:21 PM CT: [Opponent Updated] 2026-12-08: Houston -> #1 Houston",
     "2026-12-04 06:04 PM CT: Initial calendar baseline generated from rolltide.com with YouTube video links."
   ],
   "games": [
@@ -31,9 +34,9 @@
       "tv_pending": false,
       "played": true,
       "result": "W 111-93",
-      "youtube_url": "https://www.youtube.com/results?search_query=Alabama+vs+Furman+live&sp=EgJAAQ%253D%253D",
-      "youtube_title": "YouTube Live Search: Alabama vs Furman",
-      "youtube_type": "live_search"
+      "youtube_url": "https://www.youtube.com/watch?v=9RLAWunmX00",
+      "youtube_title": "Alabama Basketball Exhibition Highlights 2026 (Furman, Ole Miss, Auburn) (Roll Tide Rewind)",
+      "youtube_type": "highlights"
     },
     {
       "id": "21856",
@@ -255,9 +258,9 @@
       "tv_pending": false,
       "played": true,
       "result": "L 63-68",
-      "youtube_url": "https://www.youtube.com/results?search_query=Alabama+vs+Baylor+live&sp=EgJAAQ%253D%253D",
-      "youtube_title": "YouTube Live Search: Alabama vs Baylor",
-      "youtube_type": "live_search"
+      "youtube_url": "https://www.youtube.com/watch?v=xZfBJ8A7LGk",
+      "youtube_title": "Baylor Bears vs. Alabama Crimson Tide | Players Era 16 Quarterfinals Highlights | ESPN CBB (ESPN)",
+      "youtube_type": "highlights"
     },
     {
       "id": "21848",
@@ -352,8 +355,8 @@
       "end_date_exclusive": null,
       "time_display": "5:30 p.m. CT",
       "time_pending": false,
-      "opponent": "Houston",
-      "matchup": "vs Houston",
+      "opponent": "#1 Houston",
+      "matchup": "vs #1 Houston",
       "site_type": "Neutral",
       "location": "New York, N.Y.",
       "facility": "",
