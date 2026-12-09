@@ -3,7 +3,7 @@
 - Live Calendar Feed (.ics): https://rolltidehero.github.io/alabama-mbb-calendar/alabama-mbb-2026-27.ics
 - Subscribe Link (webcal): webcal://rolltidehero.github.io/alabama-mbb-calendar/alabama-mbb-2026-27.ics
 - Official Source: https://rolltide.com/sports/mens-basketball/schedule
-- Last Checked: 2026-12-07 09:21 PM CT
+- Last Checked: 2026-12-08 08:19 PM CT
 
 | Date | Time (CT) | Matchup | Location | TV | Result | YouTube |
 |---|---|---|---|---|---|---|
@@ -19,7 +19,7 @@
 | Thu Nov 26, 2026 | 8 p.m. CT | vs Kansas State | Las Vegas, Nev. | ESPNU | W 104-91 | [Highlights](https://www.youtube.com/watch?v=FiIh_U8oVbw) |
 | Fri Nov 27, 2026 | 7:30 p.m. CT | vs #17 Miami | Las Vegas, Nev. | ESPNU | L 81-87 | [Highlights](https://www.youtube.com/watch?v=N2JUYpr_cwI) |
 | Wed Dec 2, 2026 | 8:15 p.m. CT | at #20 Miami | Coral Gables, Fla. | ESPN | L 68-101 | [Highlights](https://www.youtube.com/watch?v=0XRliXa2FMg) |
-| Tue Dec 8, 2026 | 5:30 p.m. CT | vs #1 Houston | New York, N.Y. | ESPN | - | [Live Search](https://www.youtube.com/results?search_query=Alabama+vs+Houston+live&sp=EgJAAQ%253D%253D) |
+| Tue Dec 8, 2026 | 5:30 p.m. CT | vs #1 Houston | New York, N.Y. | ESPN | L 78-84 | [Highlights](https://www.youtube.com/watch?v=zm2y6zcBPlg) |
 | Sat Dec 12, 2026 | 2:30 p.m. CT | vs St. John's | Birmingham, Ala. | ESPN | - | [Live Search](https://www.youtube.com/results?search_query=Alabama+vs+St.+John%27s+live&sp=EgJAAQ%253D%253D) |
 | Wed Dec 16, 2026 | 6 p.m. CT | at South Florida | Tampa, Fla. | ESPN2 | - | [Live Search](https://www.youtube.com/results?search_query=Alabama+vs+South+Florida+live&sp=EgJAAQ%253D%253D) |
 | Mon Dec 21, 2026 | 6 p.m. CT | vs Iowa | Des Moines, Iowa | Peacock | - | [Live Search](https://www.youtube.com/results?search_query=Alabama+vs+Iowa+live&sp=EgJAAQ%253D%253D) |

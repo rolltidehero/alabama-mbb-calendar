@@ -1,9 +1,11 @@
 {
-  "last_checked_utc": "2026-12-08T03:21:17.170167+00:00",
-  "last_checked_ct": "2026-12-07 09:21 PM CT",
+  "last_checked_utc": "2026-12-09T02:19:56.349365+00:00",
+  "last_checked_ct": "2026-12-08 08:19 PM CT",
   "source_url": "https://rolltide.com/sports/mens-basketball/schedule",
   "game_count": 36,
   "recent_changes": [
+    "2026-12-08 08:19 PM CT: [Final] 2026-12-08 vs #1 Houston: L 78-84",
+    "2026-12-08 08:19 PM CT: [YouTube Video] 2026-12-08 vs #1 Houston: https://www.youtube.com/watch?v=zm2y6zcBPlg",
     "2026-12-07 09:21 PM CT: [YouTube Video] 2026-10-08 Furman (Exh.): https://www.youtube.com/watch?v=9RLAWunmX00",
     "2026-12-07 09:21 PM CT: [YouTube Video] 2026-11-24 vs Baylor: https://www.youtube.com/watch?v=xZfBJ8A7LGk",
     "2026-12-07 09:21 PM CT: [Opponent Updated] 2026-12-08: Houston -> #1 Houston",
@@ -368,11 +370,11 @@
       "tv_raw": "ESPN",
       "tv": "ESPN",
       "tv_pending": false,
-      "played": false,
-      "result": "",
-      "youtube_url": "https://www.youtube.com/results?search_query=Alabama+vs+Houston+live&sp=EgJAAQ%253D%253D",
-      "youtube_title": "YouTube Live Search: Alabama vs Houston",
-      "youtube_type": "live_search"
+      "played": true,
+      "result": "L 78-84",
+      "youtube_url": "https://www.youtube.com/watch?v=zm2y6zcBPlg",
+      "youtube_title": "Alabama Crimson Tide vs. Houston Cougars | Jimmy V Classic Highlights | ESPN College Basketball (ESPN)",
+      "youtube_type": "highlights"
     },
     {
       "id": "21852",
