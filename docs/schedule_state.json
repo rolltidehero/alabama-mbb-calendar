@@ -1,9 +1,12 @@
 {
-  "last_checked_utc": "2026-12-09T02:19:56.349365+00:00",
-  "last_checked_ct": "2026-12-08 08:19 PM CT",
+  "last_checked_utc": "2026-12-15T11:11:06.231800+00:00",
+  "last_checked_ct": "2026-12-15 05:11 AM CT",
   "source_url": "https://rolltide.com/sports/mens-basketball/schedule",
   "game_count": 36,
   "recent_changes": [
+    "2026-12-15 05:11 AM CT: [Opponent Updated] 2026-12-12: St. John's -> #7 St. John's",
+    "2026-12-15 05:11 AM CT: [Final] 2026-12-12 vs #7 St. John's: W 90-83",
+    "2026-12-15 05:11 AM CT: [YouTube Video] 2026-12-12 vs #7 St. John's: https://www.youtube.com/watch?v=9VC5lytZdug",
     "2026-12-08 08:19 PM CT: [Final] 2026-12-08 vs #1 Houston: L 78-84",
     "2026-12-08 08:19 PM CT: [YouTube Video] 2026-12-08 vs #1 Houston: https://www.youtube.com/watch?v=zm2y6zcBPlg",
     "2026-12-07 09:21 PM CT: [YouTube Video] 2026-10-08 Furman (Exh.): https://www.youtube.com/watch?v=9RLAWunmX00",
@@ -385,8 +388,8 @@
       "end_date_exclusive": null,
       "time_display": "2:30 p.m. CT",
       "time_pending": false,
-      "opponent": "St. John's",
-      "matchup": "vs St. John's",
+      "opponent": "#7 St. John's",
+      "matchup": "vs #7 St. John's",
       "site_type": "Neutral",
       "location": "Birmingham, Ala.",
       "facility": "",
@@ -398,11 +401,11 @@
       "tv_raw": "ESPN",
       "tv": "ESPN",
       "tv_pending": false,
-      "played": false,
-      "result": "",
-      "youtube_url": "https://www.youtube.com/results?search_query=Alabama+vs+St.+John%27s+live&sp=EgJAAQ%253D%253D",
-      "youtube_title": "YouTube Live Search: Alabama vs St. John's",
-      "youtube_type": "live_search"
+      "played": true,
+      "result": "W 90-83",
+      "youtube_url": "https://www.youtube.com/watch?v=9VC5lytZdug",
+      "youtube_title": "Highlights from Alabama's 90-83 win over No. 7 St. John's in Birmingham (Alabama Crimson Tide on AL.com)",
+      "youtube_type": "highlights"
     },
     {
       "id": "21853",
