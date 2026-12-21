@@ -1,9 +1,10 @@
 {
-  "last_checked_utc": "2026-12-17T03:26:26.182851+00:00",
-  "last_checked_ct": "2026-12-16 09:26 PM CT",
+  "last_checked_utc": "2026-12-21T21:56:43.740662+00:00",
+  "last_checked_ct": "2026-12-21 03:56 PM CT",
   "source_url": "https://rolltide.com/sports/mens-basketball/schedule",
   "game_count": 36,
   "recent_changes": [
+    "2026-12-21 03:56 PM CT: [YouTube Video] 2026-12-16 at South Florida: https://www.youtube.com/watch?v=PCWO0XcXpYo",
     "2026-12-16 09:26 PM CT: [Final] 2026-12-16 at South Florida: W 102-91",
     "2026-12-15 05:11 AM CT: [Opponent Updated] 2026-12-12: St. John's -> #7 St. John's",
     "2026-12-15 05:11 AM CT: [Final] 2026-12-12 vs #7 St. John's: W 90-83",
@@ -432,9 +433,9 @@
       "tv_pending": false,
       "played": true,
       "result": "W 102-91",
-      "youtube_url": "https://www.youtube.com/results?search_query=Alabama+vs+South+Florida+live&sp=EgJAAQ%253D%253D",
-      "youtube_title": "YouTube Live Search: Alabama vs South Florida",
-      "youtube_type": "live_search"
+      "youtube_url": "https://www.youtube.com/watch?v=PCWO0XcXpYo",
+      "youtube_title": "Alabama Men\u2019s Basketball Defeats South Florida 102-91 for First Road Win | Full Game Highlights (Alabama Crimson Tide)",
+      "youtube_type": "highlights"
     },
     {
       "id": "21854",
