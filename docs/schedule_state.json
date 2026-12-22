@@ -1,9 +1,11 @@
 {
-  "last_checked_utc": "2026-12-21T21:56:43.740662+00:00",
-  "last_checked_ct": "2026-12-21 03:56 PM CT",
+  "last_checked_utc": "2026-12-22T04:06:40.259817+00:00",
+  "last_checked_ct": "2026-12-21 10:06 PM CT",
   "source_url": "https://rolltide.com/sports/mens-basketball/schedule",
   "game_count": 36,
   "recent_changes": [
+    "2026-12-21 10:06 PM CT: [Final] 2026-12-21 vs Iowa: L 69-76",
+    "2026-12-21 10:06 PM CT: [YouTube Video] 2026-12-21 vs Iowa: https://www.youtube.com/watch?v=FiEWfKG2rAQ",
     "2026-12-21 03:56 PM CT: [YouTube Video] 2026-12-16 at South Florida: https://www.youtube.com/watch?v=PCWO0XcXpYo",
     "2026-12-16 09:26 PM CT: [Final] 2026-12-16 at South Florida: W 102-91",
     "2026-12-15 05:11 AM CT: [Opponent Updated] 2026-12-12: St. John's -> #7 St. John's",
@@ -459,11 +461,11 @@
       "tv_raw": "Peacock",
       "tv": "Peacock",
       "tv_pending": false,
-      "played": false,
-      "result": "",
-      "youtube_url": "https://www.youtube.com/results?search_query=Alabama+vs+Iowa+live&sp=EgJAAQ%253D%253D",
-      "youtube_title": "YouTube Live Search: Alabama vs Iowa",
-      "youtube_type": "live_search"
+      "played": true,
+      "result": "L 69-76",
+      "youtube_url": "https://www.youtube.com/watch?v=FiEWfKG2rAQ",
+      "youtube_title": "Alabama vs. Iowa | Highlights | Big Ten Basketball | 12/21/2026 (Big Ten Men's Basketball)",
+      "youtube_type": "highlights"
     },
     {
       "id": "21855",
