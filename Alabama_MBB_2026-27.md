@@ -3,7 +3,7 @@
 - Live Calendar Feed (.ics): https://rolltidehero.github.io/alabama-mbb-calendar/alabama-mbb-2026-27.ics
 - Subscribe Link (webcal): webcal://rolltidehero.github.io/alabama-mbb-calendar/alabama-mbb-2026-27.ics
 - Official Source: https://rolltide.com/sports/mens-basketball/schedule
-- Last Checked: 2026-12-21 10:06 PM CT
+- Last Checked: 2026-12-28 05:39 PM CT
 
 | Date | Time (CT) | Matchup | Location | TV | Result | YouTube |
 |---|---|---|---|---|---|---|
