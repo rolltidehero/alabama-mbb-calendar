@@ -3,7 +3,7 @@
 - Live Calendar Feed (.ics): https://rolltidehero.github.io/alabama-mbb-calendar/alabama-mbb-2026-27.ics
 - Subscribe Link (webcal): webcal://rolltidehero.github.io/alabama-mbb-calendar/alabama-mbb-2026-27.ics
 - Official Source: https://rolltide.com/sports/mens-basketball/schedule
-- Last Checked: 2026-12-28 05:39 PM CT
+- Last Checked: 2026-12-29 09:17 PM CT
 
 | Date | Time (CT) | Matchup | Location | TV | Result | YouTube |
 |---|---|---|---|---|---|---|
@@ -23,7 +23,7 @@
 | Sat Dec 12, 2026 | 2:30 p.m. CT | vs #7 St. John's | Birmingham, Ala. | ESPN | W 90-83 | [Highlights](https://www.youtube.com/watch?v=9VC5lytZdug) |
 | Wed Dec 16, 2026 | 6 p.m. CT | at South Florida | Tampa, Fla. | ESPN2 | W 102-91 | [Highlights](https://www.youtube.com/watch?v=PCWO0XcXpYo) |
 | Mon Dec 21, 2026 | 6 p.m. CT | vs Iowa | Des Moines, Iowa | Peacock | L 69-76 | [Highlights](https://www.youtube.com/watch?v=FiEWfKG2rAQ) |
-| Tue Dec 29, 2026 | 9 p.m. CT | Samford | Tuscaloosa, Ala. | SEC Network | - | [Live Search](https://www.youtube.com/results?search_query=Alabama+vs+Samford+live&sp=EgJAAQ%253D%253D) |
+| Tue Dec 29, 2026 | 9 p.m. CT | Samford | Tuscaloosa, Ala. | SEC Network | - | [Watch Live](https://www.youtube.com/watch?v=CdWYE2DPE3Y) |
 | Sat Jan 2, 2027 | 5 p.m. CT | at Mississippi State | Starkville, Miss. | SEC Network | - | [Live Search](https://www.youtube.com/results?search_query=Alabama+vs+Mississippi+State+live&sp=EgJAAQ%253D%253D) |
 | Tue Jan 5, 2027 | 6 p.m. CT | LSU | Tuscaloosa, Ala. | SEC Network | - | [Live Search](https://www.youtube.com/results?search_query=Alabama+vs+LSU+live&sp=EgJAAQ%253D%253D) |
 | Sat Jan 9, 2027 | 1 p.m. CT | at Arkansas | Fayetteville, Ark. | ESPN2 | - | [Live Search](https://www.youtube.com/results?search_query=Alabama+vs+Arkansas+live&sp=EgJAAQ%253D%253D) |
